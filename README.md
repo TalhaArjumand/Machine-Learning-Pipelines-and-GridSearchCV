@@ -31,3 +31,9 @@ Build a clean preprocessing and modeling pipeline, then tune it with cross-valid
 5. Define a parameter grid for PCA components and KNN neighbors.
 6. Use `StratifiedKFold` with `GridSearchCV` to tune the pipeline.
 7. Evaluate the tuned model on the held-out test set.
+
+
+## Notes
+
+- `notes/unit-1.md`: base pipeline construction and confusion-matrix evaluation
+- `notes/unit-2.md`: hyperparameter tuning with cross-validation and final test evaluation
